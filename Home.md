@@ -4,3 +4,6 @@ This is a wiki.
 Where I test.
 To wiki.
 
+We have two child pages:
+[Child](Child)
+(Kid)
